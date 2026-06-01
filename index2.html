@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Услуги - Берег Счастья</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marmelad&display=swap" rel="stylesheet">
+    <link rel="icon" href="./images/logo.png" type="image/png">
+</head>
+<body>
+
+    <!-- Шапка с меню -->
+    <header class="header">
+        <div class="menu-container">
+            <div class="logo-area">
+                <a href="./index.html"><img src="./images/logo.png" alt="Логотип Берег Счастья" class="logo" ></a>
+                <div class="contact-info">
+                    <div class="address">г. Вологда, ул. Мира 2</div>
+                    <div class="phone">+7 (900) 333 21 21</div>
+                </div>
+            </div>
+            <nav class="menu">
+                <a href="./index.html" class="menu-item">Главная</a>
+                <a href="./index2.html" class="menu-item active">Услуги</a>
+                <a href="./index3.html" class="menu-item">Мастера</a>
+                <a href="#contacts" class="menu-item">Контакты</a>
+            </nav>
+        </div>
+        <div class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Наши услуги</h1>
+                <p class="hero-subtitle">Выберите процедуру для тела и души</p>
+            </div>
+            <div class="hero-image">
+                <img src="./images/header-photo2.png" alt="Спа услуги" >
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- БЛОК: УСЛУГИ (9 карточек) - классы как на главной -->
+        <section class="popular-services">
+            <h1 class="zagolovok">Услуги</h1>
+            <div class="services-container">
+                
+                <!-- Карточка 1 -->
+                <div class="service-card">
+                    <img src="./images/service1.png" alt="Классический массаж" class="service-image">
+                    <div class="service-content">
+                        <h3 class="service-title">Классический массаж</h3>
+                        <p class="service-description">Снимает мышечное напряжение и улучшает кровообращение.</p>
+                        <div class="service-duration-wrapper">
+                            <span class="duration-label">Продолжительность:</span>
+                            <span class="duration-value">60 / 90 мин</span>
+                        </div>
+                        <div class="service-footer">
+                            <span class="service-price">2500 ₽</span>
+                            <button class="btn-book">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 2 -->
+                <div class="service-card">
+                    <img src="./images/service2.png" alt="Тайский массаж" class="service-image">
+                    <div class="service-content">
+                        <h3 class="service-title">Тайский массаж</h3>
+                        <p class="service-description">Пассивная йога + точечное давление.</p>
+                        <div class="service-duration-wrapper">
+                            <span class="duration-label">Продолжительность:</span>
+                            <span class="duration-value">90 / 120 мин</span>
+                        </div>
+                        <div class="service-footer">
+                            <span class="service-price">3500 ₽</span>
+                            <button class="btn-book">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 3 -->
+                <div class="service-card">
+                    <img src="./images/service3.png" alt="Антицеллюлитный массаж" class="service-image">
+                    <div class="service-content">
+                        <h3 class="service-title">Антицеллюлитный массаж</h3>
+                        <p class="service-description">Убирает апельсиновую корку и отёки.</p>
+                        <div class="service-duration-wrapper">
+                            <span class="duration-label">Продолжительность:</span>
+                            <span class="duration-value">60 / 90 мин</span>
+                        </div>
+                        <div class="service-footer">
+                            <span class="service-price">2800 ₽</span>
+                            <button class="btn-book">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 4 -->
+                <div class="service-card">
+                    <img src="./images/service4.png" alt="Шоколадное обёртывание" class="service-image">
+                    <div class="service-content">
+                        <h3 class="service-title">Шоколадное обёртывание</h3>
+                        <p class="service-description">Питание, увлажнение и антистресс.</p>
+                        <div class="service-duration-wrapper">
+                            <span class="duration-label">Продолжительность:</span>
+                            <span class="duration-value">60 мин</span>
+                        </div>
+                        <div class="service-footer">
+                            <span class="service-price">3500 ₽</span>
+                            <button class="btn-book">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 5 -->
+                <div class="service-card">
+                    <img src="./images/service5.png" alt="Спа-ритуал на двоих" class="service-image">
+                    <div class="service-content">
+                        <h3 class="service-title">Спа-ритуал на двоих</h3>
+                        <p class="service-description">Идеальный подарок для двоих. Массаж, обёртывание, чай.</p>
+                        <div class="service-duration-wrapper">
+                            <span class="duration-label">Продолжительность:</span>
+                            <span class="duration-value">120 мин</span>
+                        </div>
+                        <div class="service-footer">
+                            <span class="service-price">6000 ₽</span>
+                            <button class="btn-book">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 6 -->
+                <div class="service-card">
+                    <img src="./images/service6.png" alt="Массаж лица" class="service-image">
+                    <div class="service-content">
+                        <h3 class="service-title">Массаж лица с подтяжкой</h3>
+                        <p class="service-description">Лифтинг без уколов. Улучшает тонус кожи, убирает отёки.</p>
+                        <div class="service-duration-wrapper">
+                            <span class="duration-label">Продолжительность:</span>
+                            <span class="duration-value">60 мин</span>
+                        </div>
+                        <div class="service-footer">
+                            <span class="service-price">4000 ₽</span>
+                            <button class="btn-book">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 7 -->
+                <div class="service-card">
+                    <img src="./images/service7.png" alt="Гидромассаж" class="service-image">
+                    <div class="service-content">
+                        <h3 class="service-title">Гидромассаж в джакузи</h3>
+                        <p class="service-description">Водный массаж. Снимает отёки, улучшает кровообращение.</p>
+                        <div class="service-duration-wrapper">
+                            <span class="duration-label">Продолжительность:</span>
+                            <span class="duration-value">30 / 45 мин</span>
+                        </div>
+                        <div class="service-footer">
+                            <span class="service-price">1800 ₽</span>
+                            <button class="btn-book">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 8 -->
+                <div class="service-card">
+                    <img src="./images/service8.png" alt="Стоун-терапия" class="service-image">
+                    <div class="service-content">
+                        <h3 class="service-title">Стоун-терапия</h3>
+                        <p class="service-description">Глубокое тепло + массаж. Снимает боль и напряжение.</p>
+                        <div class="service-duration-wrapper">
+                            <span class="duration-label">Продолжительность:</span>
+                            <span class="duration-value">90 мин</span>
+                        </div>
+                        <div class="service-footer">
+                            <span class="service-price">4500 ₽</span>
+                            <button class="btn-book">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Карточка 9 -->
+                <div class="service-card">
+                    <img src="./images/service9.png" alt="Детский массаж" class="service-image">
+                    <div class="service-content">
+                        <h3 class="service-title">Детский массаж (от 3 до 12 лет)</h3>
+                        <p class="service-description">Мягкое воздействие для роста и здоровья.</p>
+                        <div class="service-duration-wrapper">
+                            <span class="duration-label">Продолжительность:</span>
+                            <span class="duration-value">45 мин</span>
+                        </div>
+                        <div class="service-footer">
+                            <span class="service-price">2000 ₽</span>
+                            <button class="btn-book">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ПОДВАЛ САЙТА -->
+<footer id="contacts" class="footer">
+    <div class="footer-container">
+        <div class="footer-col">
+            <div class="footer-logo">
+                <a href="index.html"><img src="./images/logo.png" alt="Берег Счастья" class="footer-logo-img"></a>
+                <span class="footer-logo-text">Берег Счастья</span>
+            </div>
+            <p class="footer-about">
+                Спа-студия в центре города. Тишина, тепло и профессиональная забота.
+            </p>
+            <div class="footer-social">
+                <a href="https://dzen.ru/plazaspa?utm_referrer=www.google.com" class="social-link"><img src="./images/yan-logo.png" alt="yandex"></a>
+                <a href="https://vk.com/" class="social-link"><img src="./images/vk.png" alt="VK"></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h4 class="footer-title">Навигация</h4>
+            <ul class="footer-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="index2.html">Услуги</a></li>
+                <li><a href="index3.html">Мастера</a></li>
+                <li><a href="#certificate">Сертификаты</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+                <li><a href="#">Политика конфиденциальности</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4 class="footer-title">Услуги</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-service-link" data-service="Классический расслабляющий массаж">Классический массаж</a></li>
+                <li><a href="#" class="footer-service-link" data-service="Тайский массаж">Тайский массаж</a></li>
+                <li><a href="#" class="footer-service-link" data-service="Антицеллюлитный массаж">Антицеллюлитный массаж</a></li>
+                <li><a href="#" class="footer-service-link" data-service="Шоколадное обёртывание">Шоколадное обёртывание</a></li>
+                <li><a href="#" class="footer-service-link" data-service="Спа-ритуал на двоих">Спа-ритуал для пар</a></li>
+                <li><a href="#" class="footer-service-link" data-service="Массаж лица с подтяжкой">Массаж лица с подтяжкой</a></li>
+                <li><a href="#" class="footer-service-link" data-service="Гидромассаж в джакузи">Гидромассаж в джакузи</a></li>
+                <li><a href="#" class="footer-service-link" data-service="Стоун-терапия">Стоун-терапия</a></li>
+                <li><a href="#" class="footer-service-link" data-service="Детский массаж (от 3 до 12 лет)">Детский массаж</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4 class="footer-title">Контакты</h4>
+            <ul class="footer-contacts">
+                <li class="contact-phone">+7 (900) 333 21 21</li>
+                <li class="contact-email">info@beregschastya.ru</li>
+                <li class="contact-address">г. Вологда, ул. Мира 2</li>
+                <li class="contact-hours">Ежедневно: 10:00 – 22:00</li>
+            </ul>
+            
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="footer-bottom-container">
+            <p class="copyright">© 2026 «Берег Счастья». Все права защищены.</p>
+            <div class="footer-bottom-links">
+                <a href="./privacy.html">Политика конфиденциальности</a>
+                <a href="./consent.html">Согласие на обработку данных</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Кнопка "Наверх" -->
+    <button id="scrollToTopBtn" class="scroll-to-top" title="Наверх">
+        <img src="./images/uparrow.svg" alt="Наверх">
+    </button>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

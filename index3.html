@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Берег Счастья - Спа-студия</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marmelad&display=swap" rel="stylesheet">
+<link rel="icon" href="./images/logo.png" type="image/png">
+</head>
+<body>
+
+    <!-- Шапка с меню --> 
+    <header class="header">
+        <div class="menu-container">
+            <div class="logo-area">
+                <a href="./index.html"><img src="./images/logo.png" alt="Логотип Берег Счастья" class="logo" ></a>
+                <div class="contact-info">
+                    <div class="address">г. Вологда, ул. Мира 2</div>
+                    <div class="phone">+7 (900) 333 21 21</div>
+                </div>
+            </div>
+            <nav class="menu">
+    <a href="./index.html" class="menu-item">Главная</a>
+    <a href="./index2.html" class="menu-item">Услуги</a>
+    <a href="./index3.html" class="menu-item">Мастера</a>
+    <a href="#contacts" class="menu-item">Контакты</a>
+</nav>
+        </div>
+        <div class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Мастера</h1>
+                <p class="hero-subtitle">Лучшие мастера для вашего комфорта!</p>
+            </div>
+            <div class="hero-image" style="display: flex; justify-content: flex-end; height: 880px;">
+    <img src="./images/header-photoo3.png" alt="Спа атмосфера">
+</div>
+        </div>
+    </header>
+
+    <main>
+        <!-- БЛОК: НАШИ МАСТЕРА (список) -->
+        <section class="masters-list">
+            
+            <!-- Мастер 1: АННА -->
+            <div class="master-item">
+                <div class="master-photo-wrapper">
+                    <svg class="master-svg" viewBox="0 0 400 400">
+                        <defs>
+                            <clipPath id="masterClip1">
+                                <circle cx="200" cy="200" r="171" />
+                            </clipPath>
+                            <path id="textPath1" d="M 15 200 A 185 185 0 1 1 385 200" fill="none" />
+                        </defs>
+                        <text font-size="18" fill="#B48C6C" font-weight="500" letter-spacing="1.5">
+                            <textPath href="#textPath1" startOffset="50%" text-anchor="middle">
+                                Люблю возвращать телу лёгкость и тепло
+                            </textPath>
+                        </text>
+                        <image href="./images/owner1.png" x="29" y="29" width="342" height="342" clip-path="url(#masterClip1)" />
+                    </svg>
+                </div>
+                <div class="master-info-block">
+                    <h2 class="master-name">Анна</h2>
+                    <p class="master-staj">Стаж 8 лет</p>
+                    <div class="master-spec">
+                        <strong>Специализация:</strong>
+                        <ul>
+                            <li>Классический массаж</li>
+                            <li>Стоун-терапия (горячие камни)</li>
+                            <li>Массаж спины и шеи</li>
+                        </ul>
+                    </div>
+                    <div class="master-edu">
+                        <strong>Образование:</strong>
+                        <p>Медицинское училище №1, специальность «Медицинский массаж», 2016 г.<br>
+                        Курсы по стоун-терапии (Тайская школа, 2020 г.)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Мастер 2: ЕЛЕНА -->
+            <div class="master-item">
+                <div class="master-photo-wrapper">
+                    <svg class="master-svg" viewBox="0 0 400 400">
+                        <defs>
+                            <clipPath id="masterClip2">
+                                <circle cx="200" cy="200" r="171" />
+                            </clipPath>
+                            <path id="textPath2" d="M 15 200 A 185 185 0 1 1 385 200" fill="none" />
+                        </defs>
+                        <text font-size="18" fill="#B48C6C" font-weight="500" letter-spacing="1.5">
+                            <textPath href="#textPath2" startOffset="50%" text-anchor="middle">
+                                Мягкая сила опытных рук
+                            </textPath>
+                        </text>
+                        <image href="./images/owner2.png" x="29" y="29" width="342" height="342" clip-path="url(#masterClip2)" />
+                    </svg>
+                </div>
+                <div class="master-info-block">
+                    <h2 class="master-name">Елена</h2>
+                    <p class="master-staj">Стаж 12 лет</p>
+                    <div class="master-spec">
+                        <strong>Специализация:</strong>
+                        <ul>
+                            <li>Классический массаж</li>
+                            <li>Шоколадное и водорослевое обёртывание</li>
+                            <li>Антистресс-программы</li>
+                        </ul>
+                    </div>
+                    <div class="master-edu">
+                        <strong>Образование:</strong>
+                        <p>Московский колледж массажа, 2012 г.<br>
+                        Сертификаты по обёртываниям (Organic Spa School, 2018 г.)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Мастер 3: ДМИТРИЙ -->
+            <div class="master-item">
+                <div class="master-photo-wrapper">
+                    <svg class="master-svg" viewBox="0 0 400 400">
+                        <defs>
+                            <clipPath id="masterClip3">
+                                <circle cx="200" cy="200" r="171" />
+                            </clipPath>
+                            <path id="textPath3" d="M 15 200 A 185 185 0 1 1 385 200" fill="none" />
+                        </defs>
+                        <text font-size="18" fill="#B48C6C" font-weight="500" letter-spacing="1.5">
+                            <textPath href="#textPath3" startOffset="50%" text-anchor="middle">
+                                Восстановление через древнюю технику
+                            </textPath>
+                        </text>
+                        <image href="./images/owner3.png" x="29" y="29" width="342" height="342" clip-path="url(#masterClip3)" />
+                    </svg>
+                </div>
+                <div class="master-info-block">
+                    <h2 class="master-name">Дмитрий</h2>
+                    <p class="master-staj">Стаж 6 лет</p>
+                    <div class="master-spec">
+                        <strong>Специализация:</strong>
+                        <ul>
+                            <li>Тайский массаж</li>
+                            <li>Спортивный массаж</li>
+                            <li>Растяжка (стретчинг)</li>
+                        </ul>
+                    </div>
+                    <div class="master-edu">
+                        <strong>Образование:</strong>
+                        <p>Школа тайского массажа «Wat Pho» (Таиланд, 2019 г.)<br>
+                        Российский государственный университет физической культуры</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Мастер 4: МИХАИЛ -->
+            <div class="master-item">
+                <div class="master-photo-wrapper">
+                    <svg class="master-svg" viewBox="0 0 400 400">
+                        <defs>
+                            <clipPath id="masterClip4">
+                                <circle cx="200" cy="200" r="171" />
+                            </clipPath>
+                            <path id="textPath4" d="M 15 200 A 185 185 0 1 1 385 200" fill="none" />
+                        </defs>
+                        <text font-size="18" fill="#B48C6C" font-weight="500" letter-spacing="1.5">
+                            <textPath href="#textPath4" startOffset="50%" text-anchor="middle">
+                                Чёткий результат в короткие сроки
+                            </textPath>
+                        </text>
+                        <image href="./images/owner4.png" x="29" y="29" width="342" height="342" clip-path="url(#masterClip4)" />
+                    </svg>
+                </div>
+                <div class="master-info-block">
+                    <h2 class="master-name">Михаил</h2>
+                    <p class="master-staj">Стаж 7 лет</p>
+                    <div class="master-spec">
+                        <strong>Специализация:</strong>
+                        <ul>
+                            <li>Лимфодренажный массаж</li>
+                            <li>Вакуумный массаж (банками)</li>
+                        </ul>
+                    </div>
+                    <div class="master-edu">
+                        <strong>Образование:</strong>
+                        <p>Институт восстановительной медицины, 2017 г.<br>
+                        Курсы по лимфодренажу и вакуум-терапии (2021 г.)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Мастер 5: ОЛЬГА -->
+            <div class="master-item">
+                <div class="master-photo-wrapper">
+                    <svg class="master-svg" viewBox="0 0 400 400">
+                        <defs>
+                            <clipPath id="masterClip5">
+                                <circle cx="200" cy="200" r="171" />
+                            </clipPath>
+                            <path id="textPath5" d="M 15 200 A 185 185 0 1 1 385 200" fill="none" />
+                        </defs>
+                        <text font-size="18" fill="#B48C6C" font-weight="500" letter-spacing="1.5">
+                            <textPath href="#textPath5" startOffset="50%" text-anchor="middle">
+                                Нежные руки для самых маленьких
+                            </textPath>
+                        </text>
+                        <image href="./images/owner5.png" x="29" y="29" width="342" height="342" clip-path="url(#masterClip5)" />
+                    </svg>
+                </div>
+                <div class="master-info-block">
+                    <h2 class="master-name">Ольга</h2>
+                    <p class="master-staj">Стаж 10 лет</p>
+                    <div class="master-spec">
+                        <strong>Специализация:</strong>
+                        <ul>
+                            <li>Детский массаж (от 3 до 12 лет)</li>
+                            <li>Общий расслабляющий массаж</li>
+                        </ul>
+                    </div>
+                    <div class="master-edu">
+                        <strong>Образование:</strong>
+                        <p>Педиатрический колледж, специальность «Детский массаж», 2014 г.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Мастер 6: ТАТЬЯНА -->
+            <div class="master-item">
+                <div class="master-photo-wrapper">
+                    <svg class="master-svg" viewBox="0 0 400 400">
+                        <defs>
+                            <clipPath id="masterClip6">
+                                <circle cx="200" cy="200" r="171" />
+                            </clipPath>
+                            <path id="textPath6" d="M 15 200 A 185 185 0 1 1 385 200" fill="none" />
+                        </defs>
+                        <text font-size="18" fill="#B48C6C" font-weight="500" letter-spacing="1.5">
+                            <textPath href="#textPath6" startOffset="50%" text-anchor="middle">
+                                Лифтинг без уколов
+                            </textPath>
+                        </text>
+                        <image href="./images/owner6.png" x="29" y="29" width="342" height="342" clip-path="url(#masterClip6)" />
+                    </svg>
+                </div>
+                <div class="master-info-block">
+                    <h2 class="master-name">Татьяна</h2>
+                    <p class="master-staj">Стаж 5 лет</p>
+                    <div class="master-spec">
+                        <strong>Специализация:</strong>
+                        <ul>
+                            <li>Букальный массаж лица</li>
+                            <li>Массаж лица по методу Жаке</li>
+                            <li>Гуаша и роллеры</li>
+                        </ul>
+                    </div>
+                    <div class="master-edu">
+                        <strong>Образование:</strong>
+                        <p>Академия косметологии, курс «Букальный массаж», 2020 г.<br>
+                        Мастер-классы у Екатерины Фёдоровой (2022 г.)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Мастер 7: ЮЛИЯ -->
+            <div class="master-item">
+                <div class="master-photo-wrapper">
+                    <svg class="master-svg" viewBox="0 0 400 400">
+                        <defs>
+                            <clipPath id="masterClip7">
+                                <circle cx="200" cy="200" r="171" />
+                            </clipPath>
+                            <path id="textPath7" d="M 15 200 A 185 185 0 1 1 385 200" fill="none" />
+                        </defs>
+                        <text font-size="18" fill="#B48C6C" font-weight="500" letter-spacing="1.5" >
+                            <textPath href="#textPath7" startOffset="50%" text-anchor="middle">
+                                Сладкий уход для бархатной кожи
+                            </textPath>
+                        </text>
+                        <image href="./images/owner7.png" x="29" y="29" width="342" height="342" clip-path="url(#masterClip7)" />
+                    </svg>
+                </div>
+                <div class="master-info-block">
+                    <h2 class="master-name">Юлия</h2>
+                    <p class="master-staj">Стаж 4 года</p>
+                    <div class="master-spec">
+                        <strong>Специализация:</strong>
+                        <ul>
+                            <li>Шоколадное обёртывание</li>
+                            <li>Спа-ритуалы (для пар, anti-age, детокс)</li>
+                            <li>Пилинги и скрабирование</li>
+                        </ul>
+                    </div>
+                    <div class="master-edu">
+                        <strong>Образование:</strong>
+                        <p>Школа спа-технологий, 2021 г.<br>
+                        Курсы по ароматерапии (2023 г.)</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- ПОДВАЛ САЙТА -->
+<footer id="contacts" class="footer">
+    <div class="footer-container">
+        <div class="footer-col">
+            <div class="footer-logo">
+                <a href="index.html"><img src="./images/logo.png" alt="Берег Счастья" class="footer-logo-img"></a>
+                <span class="footer-logo-text">Берег Счастья</span>
+            </div>
+            <p class="footer-about">
+                Спа-студия в центре города. Тишина, тепло и профессиональная забота.
+            </p>
+            <div class="footer-social">
+                <a href="https://dzen.ru/plazaspa?utm_referrer=www.google.com" class="social-link"><img src="./images/yan-logo.png" alt="yandex"></a>
+                <a href="https://vk.com/" class="social-link"><img src="./images/vk.png" alt="VK"></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h4 class="footer-title">Навигация</h4>
+            <ul class="footer-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="index2.html">Услуги</a></li>
+                <li><a href="index3.html">Мастера</a></li>
+                <li><a href="#certificate">Сертификаты</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+                <li><a href="#">Политика конфиденциальности</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4 class="footer-title">Услуги</h4>
+            <ul class="footer-links">
+                <li><a href="#" class="footer-service-link" data-service="Классический расслабляющий массаж">Классический массаж</a></li>
+                <li><a href="#" class="footer-service-link" data-service="Тайский массаж">Тайский массаж</a></li>
+                <li><a href="#" class="footer-service-link" data-service="Антицеллюлитный массаж">Антицеллюлитный массаж</a></li>
+                <li><a href="#" class="footer-service-link" data-service="Шоколадное обёртывание">Шоколадное обёртывание</a></li>
+                <li><a href="#" class="footer-service-link" data-service="Спа-ритуал на двоих">Спа-ритуал для пар</a></li>
+                <li><a href="#" class="footer-service-link" data-service="Массаж лица с подтяжкой">Массаж лица с подтяжкой</a></li>
+                <li><a href="#" class="footer-service-link" data-service="Гидромассаж в джакузи">Гидромассаж в джакузи</a></li>
+                <li><a href="#" class="footer-service-link" data-service="Стоун-терапия">Стоун-терапия</a></li>
+                <li><a href="#" class="footer-service-link" data-service="Детский массаж (от 3 до 12 лет)">Детский массаж</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4 class="footer-title">Контакты</h4>
+            <ul class="footer-contacts">
+                <li class="contact-phone">+7 (900) 333 21 21</li>
+                <li class="contact-email">info@beregschastya.ru</li>
+                <li class="contact-address">г. Вологда, ул. Мира 2</li>
+                <li class="contact-hours">Ежедневно: 10:00 – 22:00</li>
+            </ul>
+            
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="footer-bottom-container">
+            <p class="copyright">© 2026 «Берег Счастья». Все права защищены.</p>
+            <div class="footer-bottom-links">
+                <a href="./privacy.html">Политика конфиденциальности</a>
+                <a href="./consent.html">Согласие на обработку данных</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Кнопка "Наверх" -->
+    <button id="scrollToTopBtn" class="scroll-to-top" title="Наверх">
+        <img src="./images/uparrow.svg" alt="Наверх">
+    </button>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
