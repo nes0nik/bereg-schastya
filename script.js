@@ -171,6 +171,13 @@ function showReviewForm() {
             </div>
             <input type="text" id="reviewName" placeholder="Ваше имя *" class="review-input">
             <textarea id="reviewText" placeholder="Ваш отзыв *" rows="4" class="review-textarea"></textarea>
+            
+            <!-- ГАЛОЧКА СОГЛАСИЯ -->
+            <label style="display: flex; align-items: center; gap: 10px; margin: 15px 0; font-size: 14px;">
+                <input type="checkbox" id="consentReview" style="width: 18px; height: 18px;">
+                Я согласен(на) на <a href="./privacy.html" target="_blank" style="color: #C20071;">обработку персональных данных</a>
+            </label>
+            
             <button id="submitReview" class="btn-submit">Отправить отзыв</button>
         </div>`;
     document.body.appendChild(modal);
@@ -188,6 +195,9 @@ function showReviewForm() {
     
     // Отправка
     modal.querySelector('#submitReview').addEventListener('click', () => {
+        const consent = modal.querySelector('#consentReview').checked;
+        if (!consent) return alert('Для отправки отзыва необходимо дать согласие на обработку персональных данных');
+        
         const name = modal.querySelector('#reviewName').value.trim();
         const text = modal.querySelector('#reviewText').value.trim();
         if (!name || !text) return alert('Заполните обязательные поля: имя и текст отзыва');
@@ -262,6 +272,12 @@ function showPaymentModal(totalAmount, description, selectedItems) {
                         <input type="text" id="cvv" placeholder="CVV *" class="review-input" maxlength="3">
                     </div>
                     <input type="text" id="cardHolder" placeholder="Владелец карты (ИМЯ ФАМИЛИЯ) *" class="review-input">
+                    
+                    <!-- ГАЛОЧКА СОГЛАСИЯ -->
+                    <label style="display: flex; align-items: center; gap: 10px; margin: 15px 0; font-size: 14px;">
+                        <input type="checkbox" id="consentPayment" style="width: 18px; height: 18px;">
+                        Я согласен(на) на <a href="./privacy.html" target="_blank" style="color: #C20071;">обработку персональных данных</a>
+                    </label>
                 </div>
             </div>
             
@@ -287,6 +303,9 @@ function showPaymentModal(totalAmount, description, selectedItems) {
     
     // Обработка оплаты
     modal.querySelector('#confirmPaymentBtn').addEventListener('click', () => {
+        const consent = modal.querySelector('#consentPayment').checked;
+        if (!consent) return alert('Для оплаты необходимо дать согласие на обработку персональных данных');
+        
         const card = modal.querySelector('#cardNumber').value.replace(/\s/g, '');
         const exp = modal.querySelector('#expiryDate').value;
         const cvv = modal.querySelector('#cvv').value.replace(/\s/g, '');
@@ -339,7 +358,7 @@ function initCertificatePayment() {
     });
 }
 
-// ===== ЗАПИСЬ НА УСЛУГУ (двухколоночная, как оплата) =====
+// ===== ЗАПИСЬ НА УСЛУГУ (двухколоночная) =====
 function showBookingForm(serviceName = null) {
     const servicesDB = [
         { name: "Классический расслабляющий массаж", price: "2500", duration: "60 / 90 мин", description: "Мягкое, но глубокое воздействие на мышцы всего тела. Снимает напряжение, улучшает кровообращение и сон. Рекомендуется при стрессах, усталости и болях в спине." },
@@ -394,10 +413,16 @@ function showBookingForm(serviceName = null) {
                 <input type="tel" id="clientPhone" placeholder="Телефон *" class="review-input">
                 <input type="email" id="clientEmail" placeholder="Email (по желанию)" class="review-input">
                 <textarea id="clientComment" placeholder="Комментарий (пожелания...)" rows="2" class="review-textarea"></textarea>
+                
+                <!-- ГАЛОЧКА СОГЛАСИЯ -->
+                <label style="display: flex; align-items: center; gap: 10px; margin-top: 15px; font-size: 14px;">
+                    <input type="checkbox" id="consentBooking" style="width: 18px; height: 18px;">
+                    Я согласен(на) на <a href="./privacy.html" target="_blank" style="color: #C20071;">обработку персональных данных</a>
+                </label>
             </div>
             
             <button id="submitBookingBtn" class="btn-submit">Отправить заявку</button>
-            <p class="payment-note">Мы перезвоним вам в ближайшее время для подтверждения</p>
+            <p class="payment-note"> Мы перезвоним вам в ближайшее время для подтверждения</p>
         </div>`;
     
     document.body.appendChild(modal);
@@ -412,6 +437,9 @@ function showBookingForm(serviceName = null) {
     
     // Отправка заявки
     modal.querySelector('#submitBookingBtn').addEventListener('click', () => {
+        const consent = modal.querySelector('#consentBooking').checked;
+        if (!consent) return alert('Для отправки заявки необходимо дать согласие на обработку персональных данных');
+        
         const srv = selected.name;
         const dt = modal.querySelector('#bookingDate').value;
         const tm = modal.querySelector('#bookingTime').value;
@@ -464,50 +492,28 @@ function initCustomSelect(selectId, arrowId, dropdownId) {
     const dropdown = document.getElementById(dropdownId);
     if (!trigger || !arrow || !dropdown) return;
     
-    // Открытие/закрытие меню
     trigger.addEventListener('click', (e) => {
         e.stopPropagation();
-        
-        // Закрываем другие открытые меню
-        document.querySelectorAll('.select-dropdown.open').forEach(d => { 
-            if (d !== dropdown) d.classList.remove('open'); 
-        });
-        document.querySelectorAll('.select-arrow.open').forEach(a => { 
-            if (a !== arrow) a.classList.remove('open'); 
-        });
-        
+        document.querySelectorAll('.select-dropdown.open').forEach(d => { if (d !== dropdown) d.classList.remove('open'); });
+        document.querySelectorAll('.select-arrow.open').forEach(a => { if (a !== arrow) a.classList.remove('open'); });
         dropdown.classList.toggle('open');
         arrow.classList.toggle('open');
     });
 
-    // Закрытие при клике вне меню
-    document.addEventListener('click', () => { 
-        dropdown.classList.remove('open'); 
-        arrow.classList.remove('open'); 
-    });
+    document.addEventListener('click', () => { dropdown.classList.remove('open'); arrow.classList.remove('open'); });
     
-    // Логика выбора галочек
     dropdown.querySelectorAll('input[type="checkbox"]').forEach(cb => {
         cb.addEventListener('change', (e) => {
             e.stopPropagation();
-            
-            // === ЛОГИКА ДЛЯ СУММЫ (ТОЛЬКО ОДНА ГАЛОЧКА) ===
             if (selectId === 'sumSelect' && cb.checked) {
-                // Если выбрали сумму, снимаем галочки со всех остальных сумм
                 dropdown.querySelectorAll('input[type="checkbox"]').forEach(otherCb => {
                     if (otherCb !== cb) otherCb.checked = false;
                 });
             }
-            // ================================================
-            
-            // Обновляем текст в триггере
             const selected = Array.from(dropdown.querySelectorAll('input:checked')).map(c => {
-                const l = c.closest('.select-option'); 
-                return l ? l.innerText.trim() : c.value;
+                const l = c.closest('.select-option'); return l ? l.innerText.trim() : c.value;
             });
-            
             const txt = trigger.querySelector('.select-text');
-            
             if (selected.length === 0) {
                 txt.textContent = selectId === 'sumSelect' ? 'Выберите сумму' : 'Выберите услугу';
             } else if (selected.length === 1) {
@@ -592,4 +598,4 @@ document.addEventListener('DOMContentLoaded', () => {
             link.classList.remove('active');
         }
     });
-})(); 
+})();
